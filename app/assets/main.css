@@ -42,6 +42,7 @@
   --ui-text: var(--ui-color-neutral-950);
   --ui-text-highlighted: var(--ui-color-neutral-950);
 
+  --ui-bg: #ef4444;
   --ui-bg-muted: var(--ui-color-neutral-50);
   --ui-bg-elevated: #f4f4f4;
   --ui-bg-accented: #eeeeee;
